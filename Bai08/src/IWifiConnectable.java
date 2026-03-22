@@ -1,0 +1,4 @@
+interface IWifiConnectable {
+    void connectToWifi();
+
+}
